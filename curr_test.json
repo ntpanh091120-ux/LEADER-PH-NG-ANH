@@ -1,0 +1,35 @@
+[
+  {
+    "shop": "Japan",
+    "m2c": 6999,
+    "curr": "JPY",
+    "items": [
+      {
+        "price": 0,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "shop": "Taiwan",
+    "m2c": 850,
+    "curr": "TWD",
+    "items": [
+      {
+        "price": 0,
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "shop": "USA",
+    "m2c": 14900,
+    "curr": "USD",
+    "items": [
+      {
+        "price": 0,
+        "qty": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "20|ordered": {
+    "count": 15,
+    "ex": 385
+  },
+  "8|packing": {
+    "count": 6,
+    "ex": 383
+  },
+  "2|shipped": {
+    "count": 73,
+    "ex": 374
+  },
+  "3|delivered": {
+    "count": 148,
+    "ex": 373
+  },
+  "6|canceled": {
+    "count": 56,
+    "ex": 343
+  },
+  "4|returning": {
+    "count": 4,
+    "ex": 313
+  },
+  "11|waitting": {
+    "count": 27,
+    "ex": 304
+  },
+  "0|new": {
+    "count": 55,
+    "ex": 250
+  }
+}

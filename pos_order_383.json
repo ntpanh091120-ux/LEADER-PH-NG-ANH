@@ -1,0 +1,97 @@
+{
+  "data": {
+    "money_to_collect": 1200,
+    "assigning_care": null,
+    "duplicated_ip": false,
+    "charged_by_card": 0,
+    "status_history": [
+      {
+        "avatar_url": null,
+        "editor": {
+          "avatar_url": null,
+          "email": "tacticsgenshin@gmail.com",
+          "fb_id": "122165978096834091",
+          "id": "2690a0a4-7b63-47be-b96f-03482b433624",
+          "name": "An Thái",
+          "phone_number": null
+        },
+        "editor_fb": "122165978096834091",
+        "editor_id": "2690a0a4-7b63-47be-b96f-03482b433624",
+        "name": "An Thái",
+        "old_status": null,
+        "status": 0,
+        "updated_at": "2026-03-21T00:41:50"
+      },
+      {
+        "avatar_url": null,
+        "editor": {
+          "avatar_url": null,
+          "email": "tacticsgenshin@gmail.com",
+          "fb_id": "122165978096834091",
+          "id": "2690a0a4-7b63-47be-b96f-03482b433624",
+          "name": "An Thái",
+          "phone_number": null
+        },
+        "editor_fb": "122165978096834091",
+        "editor_id": "2690a0a4-7b63-47be-b96f-03482b433624",
+        "name": "An Thái",
+        "old_status": 0,
+        "status": 1,
+        "updated_at": "2026-03-21T00:41:52"
+      },
+      {
+        "avatar_url": null,
+        "editor": {
+          "avatar_url": null,
+          "email": "tacticsgenshin@gmail.com",
+          "fb_id": "122165978096834091",
+          "id": "2690a0a4-7b63-47be-b96f-03482b433624",
+          "name": "An Thái",
+          "phone_number": null
+        },
+        "editor_fb": "122165978096834091",
+        "editor_id": "2690a0a4-7b63-47be-b96f-03482b433624",
+        "name": "An Thái",
+        "old_status": 1,
+        "status": 20,
+        "updated_at": "2026-03-21T00:41:54"
+      },
+      {
+        "avatar_url": null,
+        "editor": {
+          "avatar_url": null,
+          "email": "mariifernandezbabaa552556@hotmail.com",
+          "fb_id": "9785881158197068",
+          "id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+          "name": "Thùy Linh Vận đơn",
+          "phone_number": null
+        },
+        "editor_fb": "9785881158197068",
+        "editor_id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+        "name": "Thùy Linh Vận đơn",
+        "old_status": 20,
+        "status": 8,
+        "updated_at": "2026-03-21T09:59:32"
+      }
+    ],
+    "shipping_fee": 1200,
+    "pke_mkter": null,
+    "page_id": "985622541297798",
+    "received_at_shop": false,
+    "time_send_partner": "2026-03-21T00:41:50",
+    "status": 8,
+    "system_id": 383,
+    "status_name": "packing",
+    "is_live_shopping": false,
+    "activated_promotion_advances": [],
+    "bill_phone_number": "34424776",
+    "customer": {
+      "company_info": null,
+      "list_voucher": [],
+      "used_reward_point": 0,
+      "customer_id": "593f2f7b-8db0-44ef-9726-328873f0db50",
+      "name": "Younis Yousif",
+      "assigned_user_id": "2690a0a4-7b63-47be-b96f-03482b433624",
+      "notes": [],
+      "inserted_at": "2026-03-21T00:41:50",
+      "gender": "male",

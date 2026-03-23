@@ -1,0 +1,425 @@
+{
+  "items": [
+    {
+      "added_to_cart_quantity": 0,
+      "assigning_seller": {
+        "avatar_url": null,
+        "email": "jieumine25@gmail.com",
+        "fb_id": "184483752831914",
+        "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+        "name": "Thu Hiền",
+        "phone_number": null
+      },
+      "assigning_seller_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "components": null,
+      "composite_item_id": null,
+      "discount_each_product": 0,
+      "exchange_count": 0,
+      "id": 11885646060,
+      "is_bonus_product": false,
+      "is_composite": false,
+      "is_discount_percent": false,
+      "is_wholesale": false,
+      "measure_group_id": null,
+      "note": null,
+      "note_product": "",
+      "one_time_product": false,
+      "product_id": "bfaac8ab-773d-4627-b463-d780bd4d2e4c",
+      "quantity": 4,
+      "return_quantity": 0,
+      "returned_count": 0,
+      "returning_quantity": 0,
+      "same_price_discount": 0,
+      "total_discount": 0,
+      "variation_id": "bb66cfa1-7a73-445d-b466-30271c32b519",
+      "variation_info": {
+        "avg_price": null,
+        "barcode": "51-1",
+        "brand_id": null,
+        "category_ids": [],
+        "detail": null,
+        "display_id": "138",
+        "exact_price": null,
+        "fields": [],
+        "images": [
+          "https://content.pancake.vn/2-2603/2026/3/12/0c4ea6ffd001952d90c6c23751a400e04a1d4928.jpg"
+        ],
+        "is_upsale_product": false,
+        "last_imported_price": 0,
+        "measure_info": null,
+        "name": "SADOER Turmeric Lemon Soap - 138",
+        "product_display_id": "Turmeric Lemon Soap",
+        "retail_price": 0,
+        "retail_price_original": null,
+        "tax_rate": 0,
+        "weight": 0
+      }
+    }
+  ],
+  "post_id": "1091670387352577_122095531310950154",
+  "levera_point": 0,
+  "histories": [
+    {
+      "amount_owed_to_customer": {
+        "new": 0,
+        "old": null
+      },
+      "bank_payments": {
+        "new": {},
+        "old": null
+      },
+      "editor_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "status": {
+        "new": 1,
+        "old": 0
+      },
+      "surcharges": {
+        "new": {},
+        "old": null
+      },
+      "updated_at": "2026-03-21T03:10:25"
+    },
+    {
+      "editor_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "status": {
+        "new": 20,
+        "old": 1
+      },
+      "updated_at": "2026-03-21T03:10:27"
+    },
+    {
+      "editor_id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+      "is_lock_order_by_system": {
+        "new": false,
+        "old": null
+      },
+      "is_locked": {
+        "new": true,
+        "old": false
+      },
+      "lock_order_by_user": {
+        "new": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+        "old": null
+      },
+      "status": {
+        "new": 8,
+        "old": 20
+      },
+      "updated_at": "2026-03-21T07:30:58"
+    }
+  ],
+  "customer_needs": [],
+  "charged_by_qrpay": 0,
+  "page_id": "1091670387352577",
+  "items_length": 1,
+  "p_utm_campaign": null,
+  "ads_source": "Facebook",
+  "is_livestream": false,
+  "order_currency": "USD",
+  "cash": 0,
+  "status": 8,
+  "is_smc": false,
+  "marketer": null,
+  "p_utm_content": null,
+  "shipping_fee": 14900,
+  "botcake_info": null,
+  "creator": {
+    "avatar_url": null,
+    "email": "jieumine25@gmail.com",
+    "fb_id": "184483752831914",
+    "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+    "name": "Thu Hiền",
+    "phone_number": null
+  },
+  "sub_status": null,
+  "returned_reason_name": null,
+  "charged_by_momo": 0,
+  "order_link": "https://pos.pages.fm/shop/100197417/order?order_id=270229001473692",
+  "customer_referral_code": null,
+  "customer": {
+    "last_order_at": null,
+    "username": null,
+    "creator_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+    "name": "Mina S Flor",
+    "date_of_birth": null,
+    "returned_order_count": 0,
+    "count_referrals": 0,
+    "current_debts": 0,
+    "identity_code": null,
+    "tags": [],
+    "is_block": false,
+    "customer_id": "1a2ba4ca-175a-4bf1-bc20-d1d424f14195",
+    "id": "e6f42f6a-770f-44fb-bf2c-9da8d8bc1596",
+    "referral_code": "HxNDvfET",
+    "currency": null,
+    "used_reward_point": 0,
+    "succeed_order_count": 0,
+    "order_count": 1,
+    "purchased_amount": 0,
+    "order_sources": [
+      "-1"
+    ],
+    "active_levera_pay": false,
+    "is_adjust_debts": null,
+    "gender": "female",
+    "total_amount_referred": null,
+    "shop_customer_addresses": [
+      {
+        "address": "6200 meadow wood mall appt 266 Reno Nevada zip",
+        "commune_id": "1_51884",
+        "country_code": 1,
+        "district_id": "1_R00001762",
+        "full_address": "6200 meadow wood mall appt 266 Reno Nevada zip, Reno, Washoe, Nevada",
+        "full_name": "Mina S Flor",
+        "id": "6ad9cef3-5c1c-4eed-a165-6068f342b6c3",
+        "phone_number": "17756570412",
+        "post_code": "89502",
+        "province_id": "1_R0000028"
+      }
+    ],
+    "phone_numbers": [
+      "17756570412"
+    ],
+    "user_block_id": null,
+    "notes": [],
+    "level": null,
+    "is_discount_by_level": true,
+    "assigned_user_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+    "reward_point": 0,
+    "updated_at": "2026-03-21T03:10:23",
+    "inserted_at": "2026-03-21T03:10:23",
+    "list_voucher": [],
+    "emails": [],
+    "company_info": null,
+    "conversation_tags": null,
+    "conversation_link": "https://pancake.vn/1091670387352577?customer_id=1a2ba4ca-175a-4bf1-bc20-d1d424f14195",
+    "shop_id": 100197417,
+    "fb_id": "1091670387352577_27104258659177455"
+  },
+  "advanced_platform_fee": {},
+  "tags": [],
+  "id": 3590,
+  "warehouse_id": "a6ec9973-023a-422a-b695-a70be642fc52",
+  "system_id": 3590,
+  "note": "",
+  "is_exchange_order": false,
+  "status_history": [
+    {
+      "avatar_url": null,
+      "editor": {
+        "avatar_url": null,
+        "email": "jieumine25@gmail.com",
+        "fb_id": "184483752831914",
+        "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+        "name": "Thu Hiền",
+        "phone_number": null
+      },
+      "editor_fb": "184483752831914",
+      "editor_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "name": "Thu Hiền",
+      "old_status": null,
+      "status": 0,
+      "updated_at": "2026-03-21T03:10:23"
+    },
+    {
+      "avatar_url": null,
+      "editor": {
+        "avatar_url": null,
+        "email": "jieumine25@gmail.com",
+        "fb_id": "184483752831914",
+        "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+        "name": "Thu Hiền",
+        "phone_number": null
+      },
+      "editor_fb": "184483752831914",
+      "editor_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "name": "Thu Hiền",
+      "old_status": 0,
+      "status": 1,
+      "updated_at": "2026-03-21T03:10:25"
+    },
+    {
+      "avatar_url": null,
+      "editor": {
+        "avatar_url": null,
+        "email": "jieumine25@gmail.com",
+        "fb_id": "184483752831914",
+        "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+        "name": "Thu Hiền",
+        "phone_number": null
+      },
+      "editor_fb": "184483752831914",
+      "editor_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+      "name": "Thu Hiền",
+      "old_status": 1,
+      "status": 20,
+      "updated_at": "2026-03-21T03:10:27"
+    },
+    {
+      "avatar_url": null,
+      "editor": {
+        "avatar_url": null,
+        "email": "mariifernandezbabaa552556@hotmail.com",
+        "fb_id": "9785881158197068",
+        "id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+        "name": "Thùy Linh Vận đơn",
+        "phone_number": null
+      },
+      "editor_fb": "9785881158197068",
+      "editor_id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+      "name": "Thùy Linh Vận đơn",
+      "old_status": 20,
+      "status": 8,
+      "updated_at": "2026-03-21T07:30:58"
+    }
+  ],
+  "prepaid_by_point": {
+    "money": 0,
+    "point": 0
+  },
+  "page": {
+    "id": "1091670387352577",
+    "name": "Brightening Soap Store US",
+    "username": null
+  },
+  "link": null,
+  "account_name": "Brightening Soap Store US",
+  "shipping_address": {
+    "address": "6200 meadow wood mall appt 266 Reno Nevada zip",
+    "commnue_name": "Reno",
+    "commune_code_sicepat": null,
+    "commune_id": "1_51884",
+    "commune_name": "Reno",
+    "country_code": "1",
+    "district_id": "1_R00001762",
+    "district_name": "Washoe",
+    "full_address": "6200 meadow wood mall appt 266 Reno Nevada zip, Reno, Washoe, Nevada",
+    "full_name": "Mina S Flor",
+    "marketplace_address": null,
+    "new_commune_id": null,
+    "new_full_address": null,
+    "new_province_id": null,
+    "phone_number": "17756570412",
+    "post_code": "89502",
+    "province_id": "1_R0000028",
+    "province_name": "Nevada",
+    "render_type": "old"
+  },
+  "surcharge": 0,
+  "note_print": null,
+  "fee_marketplace": 0,
+  "bill_phone_number": "17756570412",
+  "is_live_shopping": false,
+  "total_discount": 0,
+  "prepaid": 0,
+  "account": "1091670387352577",
+  "is_free_shipping": false,
+  "order_sources": -1,
+  "exchange_payment": 0,
+  "p_utm_source": null,
+  "p_utm_term": null,
+  "conversation_id": "1091670387352577_27104258659177455",
+  "time_send_partner": "2026-03-21T03:10:23",
+  "transfer_money": 0,
+  "assigning_seller": {
+    "avatar_url": null,
+    "email": "jieumine25@gmail.com",
+    "fb_id": "184483752831914",
+    "id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+    "name": "Thu Hiền",
+    "phone_number": null
+  },
+  "last_editor": {
+    "avatar_url": null,
+    "email": "mariifernandezbabaa552556@hotmail.com",
+    "fb_id": "9785881158197068",
+    "id": "c5088bcf-17d1-48a5-8440-9cb674bae14a",
+    "name": "Thùy Linh Vận đơn",
+    "phone_number": null
+  },
+  "activated_promotion_advances": [],
+  "p_utm_medium": null,
+  "total_price": 0,
+  "note_image": null,
+  "p_utm_id": null,
+  "partner_fee": 0,
+  "received_at_shop": false,
+  "warehouse_info": {
+    "address": null,
+    "affiliate_id": null,
+    "commune_id": null,
+    "custom_id": null,
+    "district_id": null,
+    "ffm_id": null,
+    "full_address": "",
+    "has_snappy_service": false,
+    "name": "US",
+    "phone_number": "0865140865",
+    "postcode": null,
+    "province_id": null,
+    "settings": null
+  },
+  "payment_purchase_histories": [],
+  "time_assign_care": null,
+  "returned_reason": null,
+  "time_assign_seller": "2026-03-21T03:10:23",
+  "assigning_seller_id": "190c7d88-6ebf-4afe-9499-1a4357dcbc45",
+  "duplicated_phone": false,
+  "tax": 0,
+  "duplicated_ip": false,
+  "return_fee": false,
+  "charged_by_card": 0,
+  "tracking_link": "https://order.pke.gg/tracking?id=gJ9Yp%2Fbt75Iorp4eSmT8HIEx%2BDo4lin4137ELf7KIAJLL%2F2cKxv1fY663U9miPxfbCWicuFMH593aDtIisynlKmR0bWsgHo%3D",
+  "partner": {
+    "cod": 0,
+    "count_of_delivery": null,
+    "custom_partner_id": "649ae5aa-daf7-4f1f-9c0a-9981a6a86068",
+    "delivery_name": null,
+    "delivery_tel": null,
+    "extend_code": null,
+    "extend_update": [],
+    "first_delivery_at": null,
+    "is_ghn_v2": null,
+    "is_returned": null,
+    "order_id_ghn": null,
+    "order_number_vtp": null,
+    "paid_at": null,
+    "partner_id": "649ae5aa-daf7-4f1f-9c0a-9981a6a86068",
+    "partner_name": "CJ US",
+    "partner_status": "request_received",
+    "picked_up_at": null,
+    "printed_form": null,
+    "service_partner": null,
+    "sort_code": null,
+    "system_created": null,
+    "total_fee": 0,
+    "updated_at": "2026-03-21T03:10:26"
+  },
+  "customer_pay_fee": false,
+  "bank_payments": {},
+  "activated_combo_products": [],
+  "buyer_total_amount": null,
+  "cod": 14900,
+  "updated_at": "2026-03-21T07:30:58.794872",
+  "inserted_at": "2026-03-21T03:10:23.591572",
+  "exchange_value": 0,
+  "bill_full_name": "Mina S Flor",
+  "money_to_collect": 14900,
+  "bill_email": null,
+  "status_name": "packing",
+  "ad_id": "120242383014850431",
+  "assigning_care": null,
+  "marketplace_id": null,
+  "pke_mkter": null,
+  "estimate_delivery_date": null,
+  "total_quantity": 4,
+  "total_price_after_sub_discount": 14900,
+  "additional_info": {
+    "booking_sn": null,
+    "delivery_deadline": null,
+    "service_partner": null
+  },
+  "assigning_care_id": null,
+  "shop_id": 100197417,
+  "order_sources_name": "Facebook"
+}

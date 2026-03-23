@@ -1,0 +1,4 @@
+status: 2
+status_text: undefined
+partner: {"cod":0,"count_of_delivery":null,"custom_partner_id":null,"delivery_name":null,"delivery_tel":null,"extend_code":"UB9574621015","extend_update":[],"first_delivery_at":null,"is_ghn_v2":null,"is_return
+all_number_fields: {"status":2}

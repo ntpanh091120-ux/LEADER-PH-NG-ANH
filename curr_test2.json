@@ -1,0 +1,42 @@
+[
+  {
+    "shop": "Oman",
+    "m2c": 1200,
+    "curr": "OMR",
+    "items": [
+      {
+        "name": "105 - NESLEMY dentures",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "shop": "UAE",
+    "m2c": 9900,
+    "curr": "AED",
+    "items": [
+      {
+        "name": "001 - Gold Necklace",
+        "qty": 1
+      },
+      {
+        "name": "002 - Gold Ring",
+        "qty": 1
+      },
+      {
+        "name": "003 - Gold Earing",
+        "qty": 1
+      },
+      {
+        "name": "008 - Necklace box",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "shop": "Saudi",
+    "m2c": 15900,
+    "curr": "SAR",
+    "items": []
+  }
+]

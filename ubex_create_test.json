@@ -1,0 +1,194 @@
+{
+  "data": {
+    "address": "House 100 Road Road 200 Manama Center  301",
+    "amount": "BHD 5.000",
+    "area": "Manama Center  - 301",
+    "city": "Bahrain",
+    "can_change_address": true,
+    "can_hold": true,
+    "can_rate": false,
+    "can_reschedule": true,
+    "content": "test - Test Product",
+    "country": "Bahrain",
+    "country_from": "United Arab Emirates",
+    "declared_currency": "BHD",
+    "declared_value": "5.000",
+    "dropoff_location": "",
+    "hold_to": null,
+    "hold_window": "2026-03-24T15:55:32+03:00",
+    "is_cod": true,
+    "is_domestic": false,
+    "is_fragile": false,
+    "is_gift": false,
+    "is_temperature": false,
+    "is_product": false,
+    "last_update": "2026-03-21T15:55:32+03:00",
+    "live_enabled": false,
+    "live_now": false,
+    "operator_code": "UBEX_BH",
+    "operator_name": "UBEX Courier Services",
+    "parcel_currency": "BHD",
+    "parcel_value": "5.000",
+    "receiver_contact": "97333000111",
+    "receiver_email": null,
+    "receiver_name": "Test Order",
+    "reschedule_to": null,
+    "reschedule_window": "2026-03-24T15:55:32+03:00",
+    "service": "Domestic Parcel (COD)",
+    "service_code": "DOP",
+    "shipment_type": "Non Document",
+    "status": "Scheduled for Pickup",
+    "weight": "1 KG",
+    "tracking": "UB4740100999",
+    "tracking_url": "https://ubex.co/tracking/UB4740100999",
+    "sender_barcode": "TEST-999",
+    "pickup_from_receiver": false,
+    "value_added_services": [
+      {
+        "title": "Cash on Delivery",
+        "code": "COD"
+      }
+    ],
+    "log": [
+      {
+        "status": "Scheduled for Pickup",
+        "title": "Pickup Scheduled",
+        "icon": {
+          "style": "regular",
+          "icon": "calendar-alt",
+          "unicode": "f073"
+        },
+        "color": "WARNING",
+        "last_update": "2026-03-21T15:55:32+03:00",
+        "station": "Bahrain",
+        "hub": "Dubai"
+      },
+      {
+        "status": "Data Received",
+        "title": "Data Received",
+        "icon": {
+          "style": "regular",
+          "icon": "inbox-in",
+          "unicode": "f310"
+        },
+        "color": "WARNING",
+        "last_update": "2026-03-21T15:55:32+03:00",
+        "station": "Bahrain",
+        "hub": "Dubai"
+      }
+    ],
+    "address_from": [
+      {
+        "uuid": "d0693d57-66dc-483e-b550-784095154f9a",
+        "title": "Main",
+        "formatted": "Warehouse 17 Warehouseland, Sharjah - Sharjah Industrial Area 18 - AE - AE United Arab Emirates",
+        "unit": "-",
+        "floor": "-",
+        "building": "0",
+        "road": "-",
+        "address_line_1": "Warehouse 17",
+        "address_line_2": "Warehouseland,",
+        "country": {
+          "uuid": "af41d7d4-1ddf-46f7-9c17-93dedd041d69",
+          "title": "United Arab Emirates"
+        },
+        "region": {
+          "uuid": "2a200233-1ec5-4a1f-8f9b-ef3eec59bc34",
+          "title": "AE - AE"
+        },
+        "city": {
+          "uuid": "ba59a4fd-4af3-4236-8de1-f9427a925c98",
+          "title": "Sharjah"
+        },
+        "area": {
+          "uuid": "d127fb3a-9b02-4aa2-bcfb-fcb057e0cca8",
+          "title": "Sharjah Industrial Area 18"
+        },
+        "extra_dir": null,
+        "is_default": false,
+        "is_verified": false,
+        "location": ""
+      }
+    ],
+    "address_to": [
+      {
+        "uuid": "5019448d-017e-4503-a148-482fc6e786d9",
+        "title": "Main",
+        "formatted": "House 100 Road Road 200 Manama Center  301",
+        "unit": "-",
+        "floor": "-",
+        "building": "100",
+        "road": "Road 200",
+        "address_line_1": "-",
+        "address_line_2": "-",
+        "country": {
+          "uuid": "8c6115bd-0276-4bf4-aed3-221bd0ca68a7",
+          "title": "Bahrain"
+        },
+        "region": {
+          "uuid": "e360167d-8446-4e53-91f0-99ef27c4c8bc",
+          "title": "Bahrain"
+        },
+        "city": {
+          "uuid": "7121f480-d89b-4508-baa4-53fccecc50b4",
+          "title": "Bahrain"
+        },
+        "area": {
+          "uuid": "9eae2cfc-8087-4784-b58d-04ae44350ba2",
+          "title": "Manama Center  - 301"
+        },
+        "extra_dir": "Test address block 300",
+        "is_default": false,
+        "is_verified": false,
+        "location": ""
+      }
+    ],
+    "customer_rating": null,
+    "other_contacts": [],
+    "payment": {
+      "charges": [
+        {
+          "title": "Base Delivery Charge (1 KG)",
+          "currency": "BHD",
+          "amount": "1.500",
+          "created_at": "2026-03-21T12:55:32.000000Z",
+          "bill_to": "shipper"
+        },
+        {
+          "title": "Cash on Delivery Charge",
+          "currency": "BHD",
+          "amount": "0.000",
+          "created_at": "2026-03-21T12:55:32.000000Z",
+          "bill_to": "shipper"
+        }
+      ],
+      "settled": false
+    },
+    "notes": [],
+    "pieces": [
+      {
+        "qty": 1,
+        "value": 5,
+        "barcode": "7049703325693013",
+        "content": "Test Product",
+        "width": 10,
+        "height": 10,
+        "length": 10,
+        "weight": 1,
+        "vol_weight": 0.2,
+        "charged_weight": 1
+      }
+    ],
+    "documents": [],
+    "is_returned": 0,
+    "bill_to": "shipper",
+    "origin_hub": {
+      "code": "DXB",
+      "country": {
+        "code": "AE"
+      }
+    }
+  },
+  "status": 200,
+  "msg": "OK"
+}

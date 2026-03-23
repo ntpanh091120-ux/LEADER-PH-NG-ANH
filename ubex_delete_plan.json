@@ -1,0 +1,256 @@
+{
+  "toKeep": [
+    {
+      "t": "UB9574621015",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB5854784739",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB9067774921",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB3795443925",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB5534318656",
+      "n": "Younis Yousif",
+      "ref": "383"
+    }
+  ],
+  "toDelete": [
+    {
+      "t": "UB7682952048",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB2069401679",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB2239755234",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB4256822938",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB7828977412",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB3346391091",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB9655018522",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB7799195183",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB7539869040",
+      "n": "Carlos Cads",
+      "ref": "378"
+    },
+    {
+      "t": "UB2672105763",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB8902704227",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB5257936311",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB6348535323",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB5044680796",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB3875556328",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB8179982899",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB5380928016",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB5840996144",
+      "n": "Tekya Roldan",
+      "ref": "379"
+    },
+    {
+      "t": "UB3206933249",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB4379935122",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB5869428846",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB8623470778",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB6409801389",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB4017192443",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB7209043432",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB4604595692",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB6507537883",
+      "n": "Anasios A. Janeanne",
+      "ref": "380"
+    },
+    {
+      "t": "UB9467471293",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB3815973381",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB5491532223",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB5993202249",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB7652399069",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB3014292452",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB7999337984",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB8468472671",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB6450051089",
+      "n": "Mer-c Tagura",
+      "ref": "382"
+    },
+    {
+      "t": "UB2307034281",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB2526449387",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB4902277476",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB1308744176",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB1661896843",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB9449088887",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB6768980563",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB7052792890",
+      "n": "Younis Yousif",
+      "ref": "383"
+    },
+    {
+      "t": "UB5689088826",
+      "n": "Younis Yousif",
+      "ref": "383"
+    }
+  ]
+}
